@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Earthfill Dam Engineering Model</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>EARTHFILL DAM</h1>
+    <p>3D Engineering Design & Construction Simulation</p>
+  </header>
+
+  <main>
+    <section class="viewer">
+      <div id="dam3d"></div>
+    </section>
+
+<section class="engineering-dashboard">
+
+  <h2>Engineering Design Parameters</h2>
+  <p>Small Earthfill Dam – Assumed Design Data</p>
+
+  <div class="design-grid">
+
+    <div class="design-card">
+      <h3>Dam Height</h3>
+      <p id="heightValue">8 m</p>
+    </div>
+
+    <div class="design-card">
+      <h3>Crest Width</h3>
+      <p id="crestValue">4 m</p>
+    </div>
+
+    <div class="design-card">
+      <h3>Base Width</h3>
+      <p id="baseValue">48 m</p>
+    </div>
+
+    <div class="design-card">
+      <h3>Dam Length</h3>
+      <p id="lengthValue">80 m</p>
+    </div>
+
+    <div class="design-card">
+      <h3>Cross-sectional Area</h3>
+      <p id="areaValue">208 m²</p>
+    </div>
+
+    <div class="design-card">
+      <h3>Earthwork Volume</h3>
+      <p id="volumeValue">16,640 m³</p>
+    </div>
+
+  </div>
+
+  <h2>Calculation Formula</h2>
+
+  <div class="formula">
+    <p>Base Width = Crest + (3 × Height) + (2.5 × Height)</p>
+    <p>Area = Crest × Height + ½ × (3 + 2.5) × Height²</p>
+    <p>Volume = Cross-sectional Area × Dam Length</p>
+  </div>
+
+</section>
+
+    <section class="controls">
+      <h2>Engineering Controls</h2>
+      <button onclick="resetCamera()">Reset View</button>
+      <button onclick="toggleWater()">Toggle Water</button>
+      <button onclick="showSection()">Cross Section</button>
+    </section>
+  </main>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>

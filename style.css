@@ -1,0 +1,119 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f3f6fa;
+  color: #243447;
+}
+
+header {
+  background: #ffffff;
+  padding: 22px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+}
+
+header h1 {
+  color: #173b58;
+  letter-spacing: 2px;
+}
+
+header p {
+  margin-top: 8px;
+  color: #64748b;
+}
+
+main {
+  padding: 20px;
+}
+
+.viewer {
+  height: 600px;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+#dam3d {
+  width: 100%;
+  height: 100%;
+}
+
+.controls {
+  background: white;
+  padding: 20px;
+  margin-top: 15px;
+  border-radius: 12px;
+}
+
+button {
+  padding: 12px 18px;
+  margin: 10px 8px 0 0;
+  border: none;
+  background: #174b70;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.engineering-dashboard {
+  background: white;
+  margin-top: 20px;
+  padding: 25px;
+  border-radius: 12px;
+}
+
+.engineering-dashboard h2 {
+  color: #173b58;
+  margin-bottom: 10px;
+}
+
+.engineering-dashboard > p {
+  color: #64748b;
+  margin-bottom: 20px;
+}
+
+.design-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.design-card {
+  background: #edf3f8;
+  padding: 20px;
+  border-radius: 10px;
+  border-left: 4px solid #174b70;
+}
+
+.design-card h3 {
+  font-size: 14px;
+  color: #64748b;
+}
+
+.design-card p {
+  font-size: 25px;
+  font-weight: bold;
+  color: #174b70;
+  margin-top: 12px;
+}
+
+.formula {
+  background: #f3f6fa;
+  padding: 20px;
+  border-radius: 10px;
+  line-height: 2;
+  overflow-wrap: anywhere;
+}
+
+@media(max-width: 650px) {
+  .design-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
